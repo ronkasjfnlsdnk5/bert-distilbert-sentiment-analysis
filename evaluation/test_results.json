@@ -11,7 +11,7 @@
       "f1": 1.0,
       "mean_inference_ms_per_sample": 151.318,
       "parameter_count": 109483778,
-      "checkpoint_size_mb": 836.08
+      "checkpoint_size_mb": null
     },
     "DistilBERT": {
       "model_id": "distilbert/distilbert-base-uncased-finetuned-sst-2-english",
@@ -21,7 +21,9 @@
       "f1": 1.0,
       "mean_inference_ms_per_sample": 54.412,
       "parameter_count": 66955010,
-      "checkpoint_size_mb": 1278.59
+      "checkpoint_size_mb": null
     }
-  }
+  },
+  "purpose": "smoke_test_only",
+  "note": "20-sample test run only. Not for final report. Checkpoint sizes were inconsistent with the full evaluation, so they are marked unverified. Use evaluation/results.json for final 872-sample results."
 }
