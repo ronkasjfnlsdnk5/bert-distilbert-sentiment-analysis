@@ -1,0 +1,27 @@
+{
+  "dataset": "GLUE SST-2 validation",
+  "samples": 20,
+  "device": "cpu",
+  "models": {
+    "BERT": {
+      "model_id": "yoshitomo-matsubara/bert-base-uncased-sst2",
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "mean_inference_ms_per_sample": 151.318,
+      "parameter_count": 109483778,
+      "checkpoint_size_mb": 836.08
+    },
+    "DistilBERT": {
+      "model_id": "distilbert/distilbert-base-uncased-finetuned-sst-2-english",
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "mean_inference_ms_per_sample": 54.412,
+      "parameter_count": 66955010,
+      "checkpoint_size_mb": 1278.59
+    }
+  }
+}

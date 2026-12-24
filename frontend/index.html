@@ -1,0 +1,160 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#070b16" />
+  <title>NeuroLab | BERT vs DistilBERT</title>
+</head>
+<body>
+  <div id="app">
+
+    <nav class="topbar">
+      <div class="brand">
+        <div class="brand-icon">N</div>
+        <span>NEURO<span class="brand-accent">LAB</span></span>
+      </div>
+      <div class="nav-status">
+        <span class="live-dot"></span>
+        AI RESEARCH ENVIRONMENT
+      </div>
+      <div class="nav-tag">SST-2 / NLP</div>
+    </nav>
+
+    <header>
+      <div class="eyebrow">TRANSFORMER MODEL BENCHMARK</div>
+      <h1>Understand the <span>sentiment.</span></h1>
+      <p>Explore the intelligence behind two powerful transformer architectures.</p>
+      <div class="hero-tags">
+        <span>01 / BERT</span>
+        <span>02 / DistilBERT</span>
+        <span>LIVE COMPARISON</span>
+      </div>
+    </header>
+
+    <main>
+
+      <section class="input-panel">
+        <div class="section-top">
+          <div>
+            <div class="eyebrow">01 — INPUT ANALYSIS</div>
+            <h2>Test your sentence</h2>
+          </div>
+          <span class="panel-index">SENTIMENT ENGINE</span>
+        </div>
+
+        <label for="sentence">ENTER YOUR TEXT</label>
+        <textarea id="sentence" rows="3">The movie was surprisingly enjoyable.</textarea>
+
+        <div class="input-bottom">
+          <p>Analyze the same sentence through both models.</p>
+          <button id="analyze">Run comparison <span>↗</span></button>
+        </div>
+        <p id="status" role="status">Connect your Hugging Face Space to begin.</p>
+      </section>
+
+      <section class="scene-panel">
+        <div class="scene-heading">
+          <div>
+            <div class="eyebrow">02 — NEURAL VISUALIZATION</div>
+            <h2>Model Arena</h2>
+            <p class="section-description">Two architectures. Independent intelligence.</p>
+          </div>
+          <span class="panel-index">3D INTERACTIVE</span>
+        </div>
+
+        <div id="scene"></div>
+
+        <div class="legend">
+          <span class="dot bert"></span> BERT
+          <span class="dot distil"></span> DistilBERT
+          <span class="scene-hint">DRAG TO ROTATE · SCROLL TO ZOOM</span>
+        </div>
+      </section>
+
+      <section class="results-section">
+        <div class="section-top">
+          <div>
+            <div class="eyebrow">03 — LIVE INFERENCE</div>
+            <h2>Prediction results</h2>
+          </div>
+          <span class="panel-index">SIDE BY SIDE</span>
+        </div>
+
+        <div class="results">
+          <article class="result-card bert-card">
+            <div class="card-top">
+              <span class="eyebrow">MODEL A / TRANSFORMER</span>
+              <span class="model-symbol">B</span>
+            </div>
+            <h2>BERT</h2>
+            <p class="model-description">Bidirectional Encoder Representations from Transformers</p>
+            <div class="result-divider"></div>
+            <div class="result-label">PREDICTED SENTIMENT</div>
+            <div id="bert-label" class="prediction">Waiting…</div>
+            <p id="bert-meta">Live result appears here</p>
+          </article>
+
+          <article class="result-card distil-card">
+            <div class="card-top">
+              <span class="eyebrow">MODEL B / DISTILLED</span>
+              <span class="model-symbol">D</span>
+            </div>
+            <h2>DistilBERT</h2>
+            <p class="model-description">A lighter and faster transformer architecture</p>
+            <div class="result-divider"></div>
+            <div class="result-label">PREDICTED SENTIMENT</div>
+            <div id="distil-label" class="prediction">Waiting…</div>
+            <p id="distil-meta">Live result appears here</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="metrics-section">
+        <div class="section-top">
+          <div>
+            <div class="eyebrow">04 — RESEARCH BENCHMARK</div>
+            <h2>Performance overview</h2>
+            <p class="section-description">Evaluation on 872 GLUE SST-2 validation samples.</p>
+          </div>
+          <span class="panel-index">MEASURED RESULTS</span>
+        </div>
+
+        <div class="metrics-grid">
+          <article class="metric-card">
+            <span>ACCURACY</span>
+            <div class="metric-values"><strong>92.55%</strong><small>BERT</small></div>
+            <div class="metric-values"><strong>91.06%</strong><small>DistilBERT</small></div>
+          </article>
+          <article class="metric-card">
+            <span>F1 SCORE</span>
+            <div class="metric-values"><strong>92.66%</strong><small>BERT</small></div>
+            <div class="metric-values"><strong>91.37%</strong><small>DistilBERT</small></div>
+          </article>
+          <article class="metric-card">
+            <span>INFERENCE TIME</span>
+            <div class="metric-values"><strong>79.407 ms</strong><small>BERT</small></div>
+            <div class="metric-values"><strong>39.147 ms</strong><small>DistilBERT</small></div>
+          </article>
+          <article class="metric-card">
+            <span>PARAMETERS</span>
+            <div class="metric-values"><strong>109.48M</strong><small>BERT</small></div>
+            <div class="metric-values"><strong>66.96M</strong><small>DistilBERT</small></div>
+          </article>
+        </div>
+      </section>
+
+    </main>
+
+    <footer>
+      <div class="footer-brand">NEUROLAB / AI RESEARCH</div>
+      <p>Binary sentiment classification · English language · GLUE SST-2</p>
+      <span>UNIVERSITY PROJECT · BERT VS DISTILBERT</span>
+    </footer>
+
+  </div>
+
+  <script type="module" src="/src.js"></script>
+</body>
+</html>
